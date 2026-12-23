@@ -4,7 +4,7 @@ console.log("started testing....")
 
 const a= 10
 const b=20
-if (a+b === 30){
+if (a+b === 50){
     console.log("test passed...")
 }
 else{
